@@ -1,3 +1,4 @@
+# Ansible
 #### Latest Releases Via Apt (Debian)
 Add the following line to _/etc/apt/sources.list_:
 
@@ -13,22 +14,8 @@ $ sudo apt-get install ansible
 
 #### Latest Releases on Mac OSX
 
-The preferred way to install ansible on a Mac is via pip.
+The preferred way to install ansible on Mac is via pip.
 ```
 $ sudo easy_install pip
 $ sudo pip install ansible
 ```
-
-- nmap
-
-#### Latest Releases Via Apt (Debian)
-
-```
-$ sudo apt-get install nmap
-```
-
-#### Latest Releases on Mac OSX
-
-```
-$ brew install nmap
-``` 
