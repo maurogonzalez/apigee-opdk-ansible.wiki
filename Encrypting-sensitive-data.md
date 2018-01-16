@@ -14,7 +14,7 @@ my_var: sensitive!!!
 my_var_2: something in the wind
 ```
 
-## To encrypt a YAML file use:
+## To encrypt a YAML file:
 Encrypt:
 ```
 $ ansible-vault encrypt --vault-password-file vault_file my_vars.yml
